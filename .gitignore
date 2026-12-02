@@ -1,0 +1,37 @@
+# Keep this repository limited to source code and the current installer.
+# Local libraries, attachments, settings, logs, backups, and build artifacts
+# remain ignored even when new files are added later.
+*
+!/.gitignore
+!/README.md
+!/LiteratureDesk.ps1
+!/启动文献管理系统.ps1
+!/运行文献管理系统.bat
+!/audit-core.ps1
+!/verify-ui.ps1
+
+!/assets/
+!/assets/app-icon.ico
+!/assets/app-icon.png
+!/assets/app-icon.svg
+!/assets/collapse-all.png
+
+!/locales/
+!/locales/en-US.json
+
+!/packaging/
+!/packaging/build.ps1
+!/packaging/ClipboardSequence.cs
+!/packaging/compatibility-check.ps1
+!/packaging/Installer.cs
+!/packaging/Launcher.cs
+!/packaging/scroll-check.ps1
+!/packaging/smoke-launch.ps1
+!/packaging/title-column-check.ps1
+!/packaging/title-switch-check.ps1
+!/packaging/title-ui-check.ps1
+!/packaging/tray-check-hook.ps1
+!/packaging/tray-check.ps1
+
+!/dist/
+!/dist/LitCab-setup-1.4.0.exe
